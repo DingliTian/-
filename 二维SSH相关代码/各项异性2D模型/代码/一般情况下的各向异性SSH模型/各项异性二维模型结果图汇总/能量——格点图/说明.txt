@@ -1,0 +1,3 @@
+1.fig：aerfa=5;       berta=4;   处于‘1’相
+2.fig：aerfa=0.5;     berta=4;   处于‘1’相
+3.fig：aerfa=1;       berta=7;  并引入胞内耦合，耦合强度J=wx;
